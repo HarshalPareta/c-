@@ -1,0 +1,30 @@
+Language: Cpp
+BasedOnStyle: LLVM
+
+# 1. SET INDENTATION AND BRACE SPACING TO TAB
+UseTab: Always
+IndentWidth: 4
+TabWidth: 4
+IndentPPDirectives: None
+
+# 2. ENFORCE ALLMAN STYLE FOR BRACES
+BreakBeforeBraces: Allman
+SpaceBeforeParens: Never
+# 3. DISABLE ALL SINGLE-LINE MERGING
+# Stops single-line functions: void foo() { return; } -> expanded to multi-line Allman
+AllowShortFunctionsOnASingleLine: None
+
+# Stops single-line blocks: while(true) { }
+AllowShortBlocksOnASingleLine: Never
+
+# Stops single-line control structures: if (a) return;
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+
+# Stops single-line lambda functions
+AllowShortLambdasOnASingleLine: None
+
+# Stops single-line case/enums/namespaces
+AllowShortCaseLabelsOnASingleLine: false
+AllowShortEnumsOnASingleLine: false
+AllowShortNamespacesOnASingleLine: false
